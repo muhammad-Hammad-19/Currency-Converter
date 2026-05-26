@@ -23,6 +23,14 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
+      <head>
+        <script
+          defer
+          data-website-id="4a86b525-f62c-496b-9b31-2391916c0841"
+          data-domain="https://currency-converter-rho-dun.vercel.app"
+          src="https://web-tracker-main-2af835e.kuberns.cloud/analytics.js"
+        ></script>
+      </head>
     </html>
   );
 }
